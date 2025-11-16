@@ -6,6 +6,7 @@ body {
     animation: backG 1s ease-in-out infinite both;
     direction: rtl;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height:100vh;
 }
 
 @keyframes backG {
@@ -227,4 +228,5 @@ body {
         transform: translateY(-5px);
         background-color: goldenrod;
     }
+
 }
