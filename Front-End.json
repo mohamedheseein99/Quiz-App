@@ -1,0 +1,242 @@
+[
+  {
+    "title": "ما هو الفرق بين reflow و repaint في المتصفح؟",
+    "anser-1": "repaint خاص بتغيير الالوان فقط، reflow خاص بإعادة ترتيب العناصر",
+    "anser-2": "reflow يحدث عند تغيير layout، بينما repaint يحدث عند تغيير الشكل البصري فقط",
+    "anser-3": "الاثنان نفس الشيء ولكن بأسماء مختلفة",
+    "anser-4": "reflow يحدث فقط عند تغيير الخطوط",
+    "good": "reflow يحدث عند تغيير layout، بينما repaint يحدث عند تغيير الشكل البصري فقط"
+  },
+  {
+    "title": "ما فائدة الـ Event Loop في JavaScript؟",
+    "anser-1": "تنفيذ الكود المتزامن فقط",
+    "anser-2": "تنظيم المهام غير المتزامنة مثل callbacks و promises",
+    "anser-3": "تشغيل الجافاسكربت multithreading",
+    "anser-4": "زيادة سرعة الكود",
+    "good": "تنظيم المهام غير المتزامنة مثل callbacks و promises"
+  },
+  {
+    "title": "ما هو مفهوم الـ Debouncing؟",
+    "anser-1": "منع تكرار تنفيذ الدالة إلا بعد انتهاء المستخدم من التفاعل",
+    "anser-2": "تنفيذ الدالة عدة مرات بسرعة",
+    "anser-3": "تسريع تنفيذ الكود",
+    "anser-4": "تشغيل الدالة كل فترة زمنية ثابتة",
+    "good": "منع تكرار تنفيذ الدالة إلا بعد انتهاء المستخدم من التفاعل"
+  },
+  {
+    "title": "ما الفرق بين localStorage و sessionStorage؟",
+    "anser-1": "localStorage يتم مسحه عند إغلاق المتصفح، sessionStorage يبقى دائمًا",
+    "anser-2": "sessionStorage يبقى للجلسة فقط، localStorage يبقى دائمًا",
+    "anser-3": "الاتنين نفس الوظيفة",
+    "anser-4": "sessionStorage مساحة أكبر",
+    "good": "sessionStorage يبقى للجلسة فقط، localStorage يبقى دائمًا"
+  },
+  {
+    "title": "ما هي خاصية will-change في CSS؟",
+    "anser-1": "تتحكم في شادو العنصر",
+    "anser-2": "تزيد سرعة transition",
+    "anser-3": "تغير مكان العنصر في DOM",
+    "anser-4": "تنبه المتصفح لتحسين أداء التحريك قبل حدوثه",
+    "good":  "تنبه المتصفح لتحسين أداء التحريك قبل حدوثه"
+  },
+  {
+    "title": "متى نستخدم useCapture في addEventListener؟",
+    "anser-1": "عندما نريد تنفيذ الحدث في مرحلة الـ capturing",
+    "anser-2": "لإلغاء حدث آخر",
+    "anser-3": "لزيادة سرعة الأحداث",
+    "anser-4": "لتشغيل الحدث مرة واحدة فقط",
+    "good": "عندما نريد تنفيذ الحدث في مرحلة الـ capturing"
+  },
+  {
+    "title": "ما هو مفهوم الـ Critical Rendering Path؟",
+    "anser-1": "حجم الصور في الصفحة",
+    "anser-2": "الخطوات اللازمة لتحويل HTML و CSS إلى صفحة مرئية",
+    "anser-3": "أوامر الجافاسكربت",
+    "anser-4": "ملفات التخزين المؤقت",
+    "good": "الخطوات اللازمة لتحويل HTML و CSS إلى صفحة مرئية"
+  },
+  {
+    "title": "أي مما يلي يسبب blocking للـ Rendering؟",
+    "anser-1": "CSS فقط",
+    "anser-2": "JavaScript فقط",
+    "anser-3": "CSS و JavaScript",
+    "anser-4": "HTML فقط",
+    "good": "CSS و JavaScript"
+  },
+  {
+    "title": "لماذا يعتبر innerHTML غير آمن؟",
+    "anser-1": "لأنه بطيء دائمًا",
+    "anser-2": "لأنه قد يسبب XSS إذا استُخدم مع بيانات خارجية",
+    "anser-3": "لأنه لا يدعم HTML",
+    "anser-4": "لأنه لا يعمل في المتصفحات القديمة",
+    "good": "لأنه قد يسبب XSS إذا استُخدم مع بيانات خارجية"
+  },
+  {
+    "title": "ما الفرق بين defer و async في تحميل سكربتات JS؟",
+    "anser-1": "async يمنع تشغيل السكربت، defer يشغله فورًا",
+    "anser-2": "الاثنان يعملان بنفس الشكل",
+    "anser-3": "defer يشغل السكربت بعد تحميل الصفحة، async يشغله بمجرد تحميله",
+    "anser-4": "async يعمل فقط مع inline scripts",
+    "good": "defer يشغل السكربت بعد تحميل الصفحة، async يشغله بمجرد تحميله"
+  },
+  {
+    "title": "ما فائدة خاصية pointer-events: none؟",
+    "anser-1": "تعطيل الـ CSS",
+    "anser-2": "منع العنصر من استقبال أي تفاعل بالماوس",
+    "anser-3": "إخفاء العنصر",
+    "anser-4": "تحريك العنصر",
+    "good": "منع العنصر من استقبال أي تفاعل بالماوس"
+  },
+  {
+    "title": "ما الفرق بين == و === في JavaScript؟",
+    "anser-1": "== يقارن القيمة فقط، === يقارن النوع والقيمة",
+    "anser-2": "== يقارن النوع والقيمة، === يقارن القيمة فقط",
+    "anser-3": "الاثنان متطابقان",
+    "anser-4": "=== تستخدم في DOM فقط",
+    "good":"== يقارن النوع والقيمة، === يقارن القيمة فقط"
+  },
+  {
+    "title": "ما النتيجة: [] == ![] ؟",
+    "anser-1": "true",
+    "anser-2": "false",
+    "anser-3": "undefined",
+    "anser-4": "error",
+    "good": "true"
+  },
+  {
+    "title": "ما هو مفهوم Shadow DOM؟",
+    "anser-1": "DOM خاص للصور",
+    "anser-2": "DOM خاص بالـ SEO",
+    "anser-3": "DOM مخصص للأنيميشن",
+    "anser-4": "طبقة DOM معزولة داخل عناصر الويب",
+    "good":"طبقة DOM معزولة داخل عناصر الويب"
+  },
+  {
+    "title": "ما الذي يميز fetch عن XMLHttpRequest؟",
+    "anser-1": "fetch لا يدعم promises",
+    "anser-2": "XMLHttpRequest أسرع دائمًا",
+    "anser-3": "fetch يعمل بدون إنترنت",
+    "anser-4": "fetch أبسط ويدعم promises",
+    "good": "fetch أبسط ويدعم promises"
+  },
+  {
+    "title": "ما هو Layout Thrashing؟",
+    "anser-1": "إعادة تحميل CSS",
+    "anser-2": "تكرار reflow بسبب قراءة وكتابة الـ DOM بشكل متتالي",
+    "anser-3": "فشل تحميل الصور",
+    "anser-4": "زيادة حجم JavaScript",
+    "good":"تكرار reflow بسبب قراءة وكتابة الـ DOM بشكل متتالي"
+  },
+  {
+    "title": "لماذا يعتبر CSS Selector المعقد بطيء؟",
+    "anser-1": "لأن المتصفح يجب أن يبحث من اليمين لليسار",
+    "anser-2": "لأنه يمنع الـ JS من العمل",
+    "anser-3": "لأنه يستهلك الذاكرة فقط",
+    "anser-4": "لأنه يمنع animations",
+    "good": "لأن المتصفح يجب أن يبحث من اليمين لليسار"
+  },
+  {
+    "title": "ما فائدة preconnect في تحسين الأداء؟",
+    "anser-1": "تحميل الصور أسرع",
+    "anser-2": "تجهيز اتصال بالخادم قبل الحاجة إليه",
+    "anser-3": "تخزين CSS مؤقتًا",
+    "anser-4": "إزالة ملفات غير مستخدمة",
+    "good":  "تجهيز اتصال بالخادم قبل الحاجة إليه"
+  },
+  {
+    "title": "ماذا يفعل Object.freeze؟",
+    "anser-1": "يحذف الكائن",
+    "anser-2": "يمنع تعديل خصائص الكائن",
+    "anser-3": "يجعل الكائن قابل للتعديل فقط",
+    "anser-4": "ينسخ الكائن",
+    "good":"يمنع تعديل خصائص الكائن"
+  },
+  {
+    "title": "ما هو الفرق بين passive و non-passive event listeners؟",
+    "anser-1": "passive يسمح بالscroll بدون انتظار الكود",
+    "anser-2": "non-passive أسرع دائمًا",
+    "anser-3": "passive يستخدم للحماية فقط",
+    "anser-4": "الاثنان نفس الوظيفة",
+    "good":"passive يسمح بالscroll بدون انتظار الكود"
+  },
+  {
+    "title": "أي من التالي يمثل closure؟",
+    "anser-1": "دالة تحتفظ بالمتغيرات المحيطة بها",
+    "anser-2": "دالة بدون متغيرات",
+    "anser-3": "كائن",
+    "anser-4": "مصفوفة",
+    "good":"دالة تحتفظ بالمتغيرات المحيطة بها"
+  },
+  {
+    "title": "ما الفرق بين shallow copy و deep copy؟",
+    "anser-1": "deep copy ينسخ المرجع فقط، shallow copy ينسخ القيم الحقيقية",
+    "anser-2": "لا يوجد فرق",
+    "anser-3": "shallow copy ينسخ المرجع فقط، deep copy ينسخ القيم الحقيقية",
+    "anser-4": "كلاهما نفس الشيء",
+    "good": "shallow copy ينسخ المرجع فقط، deep copy ينسخ القيم الحقيقية"
+  },
+  {
+    "title": "ما الفرق بين forEach و map؟",
+    "anser-1": "forEach لا يعيد مصفوفة جديدة، map يعيد مصفوفة جديدة",
+    "anser-2": "map لا يعيد مصفوفة جديدة، forEach يعيد مصفوفة جديدة",
+    "anser-3": "لا يوجد فرق",
+    "anser-4": "كلاهما نفس الشيء",
+    "good":"forEach لا يعيد مصفوفة جديدة، map يعيد مصفوفة جديدة"
+  },
+  {
+    "title": "أي من التالي يمثل خاصية ديناميكية لكائن؟",
+    "anser-1": "obj['key'] = value",
+    "anser-2": "obj.key = value",
+    "anser-3": "Object.defineProperty(obj, 'key', {value})",
+    "anser-4": "كل ما سبق",
+    "good":"كل ما سبق"
+  },
+  {
+    "title": "ما الفرق بين innerHTML و textContent؟",
+    "anser-1": "innerHTML يعيد كل HTML، textContent يعيد النص فقط",
+    "anser-2": "textContent يعيد كل HTML، innerHTML يعيد النص فقط",
+    "anser-3": "لا يوجد فرق",
+    "anser-4": "كلاهما يعيد نفس الشيء",
+    "good": "innerHTML يعيد كل HTML، textContent يعيد النص فقط"
+  },
+  {
+    "title": "ما الفرق بين == و ===؟",
+    "anser-1": "== يتحقق من القيمة فقط، === يتحقق من القيمة والنوع",
+    "anser-2": "== يتحقق من النوع فقط، === يتحقق من القيمة",
+    "anser-3": "لا يوجد فرق",
+    "anser-4": "== يتحقق من القيمة والنوع، === يتحقق من القيمة فقط",
+    "good": "== يتحقق من القيمة فقط، === يتحقق من القيمة والنوع"
+  },
+  {
+    "title": "أي من التالي يُستخدم لإنشاء كائن جديد؟",
+    "anser-1": "new Object()",
+    "anser-2": "{}",
+    "anser-3": "Object.create()",
+    "anser-4": "كل ما سبق",
+    "good": "كل ما سبق"
+  },
+  {
+    "title": "أي من التالي يُستخدم لتخطي خطوة في الحلقة؟",
+    "anser-1": "break",
+    "anser-2": "continue",
+    "anser-3": "return",
+    "anser-4": "stop",
+    "good": "continue"
+  },
+  {
+    "title": "ما الفرق بين == null و === null؟",
+    "anser-1": "== null يتحقق من null و undefined، === null يتحقق من null فقط",
+    "anser-2": "== null يتحقق من null فقط، === null يتحقق من null و undefined",
+    "anser-3": "لا يوجد فرق",
+    "anser-4": "كلاهما نفس الشيء",
+    "good":"== null يتحقق من null و undefined، === null يتحقق من null فقط"
+  },
+  {
+    "title": "أي من التالي يمثل خطأ في JavaScript؟",
+    "anser-1": "SyntaxError",
+    "anser-2": "TypeError",
+    "anser-3": "ReferenceError",
+    "anser-4": "كل ما سبق",
+    "good":  "كل ما سبق"
+  }
+]

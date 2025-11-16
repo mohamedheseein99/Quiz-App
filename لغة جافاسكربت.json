@@ -1,0 +1,242 @@
+[
+  {
+    "title": "ما هي طريقة إعلان متغيّر قيمته لا تتغير في جافاسكربت؟",
+    "anser-1": "var",
+    "anser-2": "let",
+    "anser-3": "const",
+    "anser-4": "static",
+    "good": "const"
+  },
+  {
+    "title": "أيّ منهم يعطي مقارنة بدون تحويل نوع (strict equality)؟",
+    "anser-1": "==",
+    "anser-2": "===",
+    "anser-3": "!=",
+    "anser-4": "!==",
+    "good": "==="
+  },
+  {
+    "title": "ما الفرق بين let و var؟",
+    "anser-1": "let scoped block و var scoped function",
+    "anser-2": "لا يوجد فرق",
+    "anser-3": "var يختفي بعد استخدامه",
+    "anser-4": "let يستخدم فقط داخل functions",
+    "good": "let scoped block و var scoped function"
+  },
+  {
+    "title": "ما هي قيمة typeof [] في جافاسكربت؟",
+    "anser-1": "object",
+    "anser-2": "array",
+    "anser-3": "undefined",
+    "anser-4": "null",
+    "good": "object"
+  },
+  {
+    "title": "ما هو الحد الأقصى للعدد في جافاسكربت؟",
+    "anser-1": "Infinity",
+    "anser-2": "Number.MAX_VALUE",
+    "anser-3": "Number.MIN_VALUE",
+    "anser-4": "NaN",
+    "good": "Number.MAX_VALUE"
+  },
+  {
+    "title": "أي من التالي يُمثل دالة سهمية؟",
+    "anser-1": "function() {}",
+    "anser-2": "() => {}",
+    "anser-3": "function => {}",
+    "anser-4": "var f = func()",
+    "good": "() => {}"
+  },
+  {
+    "title": "ما هي قيمة null في typeof؟",
+    "anser-1": "null",
+    "anser-2": "object",
+    "anser-3": "undefined",
+    "anser-4": "NaN",
+    "good":"object"
+  },
+  {
+    "title": "ما الفرق بين slice و splice؟",
+    "anser-1": "slice تعدل المصفوفة الأصلية، splice لا",
+    "anser-2": "slice ترجع نسخة جديدة، splice تعدل المصفوفة الأصلية",
+    "anser-3": "slice و splice نفس الشيء",
+    "anser-4": "slice تحذف العناصر، splice تنسخها",
+    "good": "slice ترجع نسخة جديدة، splice تعدل المصفوفة الأصلية"
+  },
+  {
+    "title": "أي من التالي يُستخدم لتحويل نص إلى عدد صحيح؟",
+    "anser-1": "parseInt()",
+    "anser-2": "Number()",
+    "anser-3": "toString()",
+    "anser-4": "parseFloat()",
+    "good": "parseInt()"
+  },
+  {
+    "title": "ما الفرق بين undefined و null؟",
+    "anser-1": "undefined يعني القيمة غير موجودة، null يعني لا شيء",
+    "anser-2": "لا يوجد فرق",
+    "anser-3": "undefined يعني فارغ، null يعني صفر",
+    "anser-4": "null يعني القيمة غير موجودة، undefined يعني لا شيء",
+    "good":"undefined يعني القيمة غير موجودة، null يعني لا شيء"
+  },
+  {
+    "title": "أي من التالي يُستخدم لإيقاف تنفيذ حلقة for؟",
+    "anser-1": "stop",
+    "anser-2": "break",
+    "anser-3": "exit",
+    "anser-4": "continue",
+    "good": "break"
+  },
+  {
+    "title": "ما الفرق بين call و apply؟",
+    "anser-1": "call يأخذ معطيات كمصفوفة، apply يأخذ معطيات منفصلة",
+    "anser-2": "apply يأخذ معطيات كمصفوفة، call يأخذ معطيات منفصلة",
+    "anser-3": "لا يوجد فرق",
+    "anser-4": "كلاهما يغير السياق فقط",
+    "good": "apply يأخذ معطيات كمصفوفة، call يأخذ معطيات منفصلة"
+  },
+  {
+    "title": "أي من التالي يضيف عنصر في نهاية المصفوفة؟",
+    "anser-1": "pop()",
+    "anser-2": "push()",
+    "anser-3": "shift()",
+    "anser-4": "unshift()",
+    "good": "push()"
+  },
+  {
+    "title": "أي من التالي يزيل العنصر الأول من المصفوفة؟",
+    "anser-1": "shift()",
+    "anser-2": "pop()",
+    "anser-3": "push()",
+    "anser-4": "unshift()",
+    "good":  "shift()"
+  },
+  {
+    "title": "ما الفرق بين Object.freeze و Object.seal؟",
+    "anser-1": "freeze تمنع التعديل والإضافة، seal تمنع الإضافة فقط",
+    "anser-2": "seal تمنع التعديل والإضافة، freeze تمنع الإضافة فقط",
+    "anser-3": "لا يوجد فرق",
+    "anser-4": "كلاهما يمنع حذف الخصائص فقط",
+    "good": "freeze تمنع التعديل والإضافة، seal تمنع الإضافة فقط"
+  },
+  {
+    "title": "ما الفرق بين null و NaN؟",
+    "anser-1": "null يعني لا شيء، NaN يعني نتيجة عملية حسابية غير صالحة",
+    "anser-2": "لا يوجد فرق",
+    "anser-3": "NaN يعني فارغ، null يعني صفر",
+    "anser-4": "كلاهما نفس الشيء",
+    "good": "null يعني لا شيء، NaN يعني نتيجة عملية حسابية غير صالحة"
+  },
+  {
+    "title": "أي من التالي يُستخدم لتكرار جميع خصائص كائن؟",
+    "anser-1": "for",
+    "anser-2": "for...in",
+    "anser-3": "for...of",
+    "anser-4": "while",
+    "good": "for...in"
+  },
+  {
+    "title": "أي من التالي يُستخدم لتكرار عناصر مصفوفة؟",
+    "anser-1": "for...in",
+    "anser-2": "for...of",
+    "anser-3": "forEach",
+    "anser-4": "كل ما سبق",
+    "good": "كل ما سبق"
+  },
+  {
+    "title": "ما الفرق بين == و !=؟",
+    "anser-1": "== يتحقق من القيمة فقط، != يتحقق من القيمة فقط",
+    "anser-2": "== يتحقق من القيمة والنوع، != يتحقق من القيمة فقط",
+    "anser-3": "== يتحقق من النوع فقط، != يتحقق من النوع فقط",
+    "anser-4": "لا يوجد فرق",
+    "good":"== يتحقق من القيمة فقط، != يتحقق من القيمة فقط"
+  },
+  {
+    "title": "أي من التالي يُمثل وعد (Promise) صحيح؟",
+    "anser-1": "new Promise((resolve, reject) => {})",
+    "anser-2": "Promise.resolve()",
+    "anser-3": "Promise.reject()",
+    "anser-4": "كل ما سبق",
+    "good":"كل ما سبق"
+  },
+  {
+    "title": "ما الفرق بين async و defer في تحميل السكربت؟",
+    "anser-1": "async ينفذ فورًا، defer ينفذ بعد تحميل الصفحة",
+    "anser-2": "async ينفذ بعد تحميل الصفحة، defer ينفذ فورًا",
+    "anser-3": "لا يوجد فرق",
+    "anser-4": "كلاهما يمنع تحميل السكربت",
+    "good":  "async ينفذ فورًا، defer ينفذ بعد تحميل الصفحة"
+  },
+  {
+    "title": "أي من التالي يُستخدم لإزالة عنصر من المصفوفة حسب القيمة؟",
+    "anser-1": "splice",
+    "anser-2": "pop",
+    "anser-3": "filter",
+    "anser-4": "push",
+    "good":"filter"
+  },
+  {
+    "title": "ما الفرق بين var و function declaration؟",
+    "anser-1": "function declaration يمكن استدعاؤها قبل تعريفها، var لا",
+    "anser-2": "var يمكن استدعاؤها قبل تعريفها، function لا",
+    "anser-3": "لا يوجد فرق",
+    "anser-4": "كلاهما نفس الشيء",
+    "good":"function declaration يمكن استدعاؤها قبل تعريفها، var لا"
+  },
+  {
+    "title": "أي من التالي يستخدم لتجميع جميع الأخطاء في Promise؟",
+    "anser-1": "catch",
+    "anser-2": "then",
+    "anser-3": "finally",
+    "anser-4": "all",
+    "good":  "catch"
+  },
+  {
+    "title": "ما الفرق بين finally و then في Promise؟",
+    "anser-1": "then يعالج النتائج، finally ينفذ دائمًا بعد التنفيذ",
+    "anser-2": "finally يعالج النتائج، then ينفذ دائمًا",
+    "anser-3": "لا يوجد فرق",
+    "anser-4": "كلاهما نفس الشيء",
+    "good":"then يعالج النتائج، finally ينفذ دائمًا بعد التنفيذ"
+  },
+  {
+    "title": "أي من التالي يستخدم لتجميع النصوص؟",
+    "anser-1": "+",
+    "anser-2": "concat()",
+    "anser-3": "join()",
+    "anser-4": "كل ما سبق حسب السياق",
+    "good": "كل ما سبق حسب السياق"
+  },
+  {
+    "title": "ما الفرق بين let و const؟",
+    "anser-1": "let يمكن تغيير القيمة، const لا يمكن تغييرها",
+    "anser-2": "const يمكن تغيير القيمة، let لا يمكن تغييرها",
+    "anser-3": "لا يوجد فرق",
+    "anser-4": "كلاهما نفس الشيء",
+    "good":"let يمكن تغيير القيمة، const لا يمكن تغييرها"
+  },
+  {
+    "title": "ما الفرق بين isNaN() و Number.isNaN()؟",
+    "anser-1": "Number.isNaN يحول القيمة أولًا ثم يتحقق، isNaN يتحقق مباشرة",
+    "anser-2": "isNaN يحول القيمة أولًا ثم يتحقق، Number.isNaN يتحقق مباشرة",
+    "anser-3": "لا يوجد فرق",
+    "anser-4": "كلاهما نفس الشيء",
+    "good":"isNaN يحول القيمة أولًا ثم يتحقق، Number.isNaN يتحقق مباشرة"
+  },
+  {
+    "title": "أي من التالي يستخدم لإنشاء نسخة من مصفوفة؟",
+    "anser-1": "slice()",
+    "anser-2": "concat()",
+    "anser-3": "[...array]",
+    "anser-4": "كل ما سبق",
+    "good":  "كل ما سبق"
+  },
+  {
+    "title": "ما الفرق بين call stack و event loop؟",
+    "anser-1": "event loop ينفذ الدوال مباشرة، call stack يدير المهام غير المتزامنة",
+    "anser-2": "لا يوجد فرق",
+    "anser-3": "call stack ينفذ الدوال مباشرة، event loop يدير المهام غير المتزامنة",
+    "anser-4": "كلاهما نفس الشيء",
+    "good":"call stack ينفذ الدوال مباشرة، event loop يدير المهام غير المتزامنة"
+  }
+]
